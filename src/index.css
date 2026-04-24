@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&family=Space+Grotesk:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 7.5%;
+    --foreground: 0 0% 88.6%;
+    --card: 0 0% 10.6%;
+    --card-foreground: 0 0% 88.6%;
+    --popover: 0 0% 7.5%;
+    --popover-foreground: 0 0% 88.6%;
+    --primary: 346 100% 65.5%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 16.5%;
+    --secondary-foreground: 0 0% 88.6%;
+    --muted: 0 0% 16.5%;
+    --muted-foreground: 350 20% 80%;
+    --accent: 0 0% 16.5%;
+    --accent-foreground: 0 0% 88.6%;
+    --destructive: 4 100% 83.5%;
+    --destructive-foreground: 0 0% 0%;
+    --border: 0 0% 16.5%;
+    --input: 0 0% 16.5%;
+    --ring: 346 100% 65.5%;
+    --radius: 0px;
+    --sidebar-background: 0 0% 0%;
+    --sidebar-foreground: 0 0% 88.6%;
+    --sidebar-primary: 346 100% 65.5%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 16.5%;
+    --sidebar-accent-foreground: 0 0% 88.6%;
+    --sidebar-border: 0 0% 16.5%;
+    --sidebar-ring: 346 100% 65.5%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-hey-bg text-hey-white antialiased;
+    font-family: 'Space Grotesk', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Epilogue', sans-serif;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #131313;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a2a;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #ff4e7c;
+  }
+}
+
+@layer components {
+  /* Background patterns */
+  .bg-dots {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .bg-stripes {
+    background: repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.04),
+      rgba(255, 255, 255, 0.04) 10px,
+      transparent 10px,
+      transparent 20px
+    );
+  }
+
+  .bg-stripes-strong {
+    background: repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.08),
+      rgba(255, 255, 255, 0.08) 10px,
+      transparent 10px,
+      transparent 20px
+    );
+  }
+
+  /* Section divider */
+  .section-divider {
+    border-top: 4px solid #ffffff;
+  }
+
+  /* Label bold style */
+  .label-bold {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 1.0;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* Display text */
+  .text-display {
+    font-family: 'Epilogue', sans-serif;
+    font-weight: 900;
+    font-size: clamp(40px, 7vw, 80px);
+    line-height: 1.0;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+  }
+
+  .text-headline {
+    font-family: 'Epilogue', sans-serif;
+    font-weight: 800;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  /* Grayscale to color hover effect */
+  .grayscale-hover {
+    filter: grayscale(100%);
+    transition: filter 0.4s ease, transform 0.4s ease;
+  }
+
+  .grayscale-hover:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+  }
+
+  /* Image container with overflow hidden for scale effect */
+  .img-zoom-container {
+    overflow: hidden;
+  }
+
+  .img-zoom-container img {
+    transition: filter 0.4s ease, transform 0.4s ease;
+  }
+
+  .img-zoom-container:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+  }
+}
+
+@layer utilities {
+  .animation-delay-100 {
+    animation-delay: 100ms;
+  }
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  .animation-delay-500 {
+    animation-delay: 500ms;
+  }
+}
